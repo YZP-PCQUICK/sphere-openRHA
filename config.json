@@ -1,0 +1,168 @@
+{
+  "gateway": {
+    "base_url": "http://127.0.0.1:8788/v1",
+    "model": "minimax-m3.1-flash",
+    "summary_model": "space-bunny",
+    "api_key": "",
+    "timeout": 300,
+    "api_key_field": "launcher_key",
+    "plan_model": "glm-5.3-flash",
+    "reply_model": "minimax-m3.1-flash",
+    "vision_model": "glm-5v-turbo",
+    "api_key_env": "WORKBUDDY_API_KEY"
+  },
+  "bot": {
+    "name": "Pearl",
+    "alias": [
+      "Pearl"
+    ],
+    "reply_in_group": "mention",
+    "group_keywords": [],
+    "max_reply_chars": 2000,
+    "min_interval": 2.0,
+    "history_turns": 12,
+    "allow_all": false,
+    "moments": {
+      "enabled": true,
+      "window": [
+        "19:30",
+        "23:10"
+      ]
+    },
+    "allowed_patterns": [],
+    "owner_ids": [],
+    "split_replies": true,
+    "max_bubbles": 3,
+    "proactive": {
+      "enabled": true,
+      "idle_minutes": [
+        30,
+        120
+      ],
+      "daily_cap": 9999,
+      "night_start": "23:40",
+      "night_end": "07:30",
+      "night_probability": 0.03,
+      "night_daily_cap": 1
+    },
+    "sleep": {
+      "enabled": true,
+      "wake_after_messages": 5,
+      "wake_window_minutes": 30,
+      "awake_hours_after_wake": 8,
+      "night_wake_probability": 0.08
+    },
+    "mood_tick_minutes": 15,
+    "take_breaks": {
+      "enabled": true,
+      "min_minutes": 25,
+      "max_minutes": 90
+    },
+    "sticker_chance": 0,
+    "typing_scale": 0,
+    "merge_wait_ms": 4000,
+    "dual_model": true,
+    "feedback_correction": true
+  },
+  "memory": {
+    "core_max_chars": 600000,
+    "daily_max_chars": 100000,
+    "recall_days": 60,
+    "raw_retention_days": 365,
+    "consolidate_at": "03:10",
+    "chunk_chars": 3500,
+    "daily_input_max_chars": 400000,
+    "recent_hours": 24,
+    "episode_cadence_minutes": 45,
+    "episode_keep": 5000,
+    "episode_recall": 5000,
+    "context_token_budget": 2000000,
+    "relation_half_life_hours": 24.0,
+    "episode_pressure_limit": 200,
+    "feedback_window_hours": 12
+  },
+  "transport": {
+    "type": "webhook",
+    "host": "127.0.0.1",
+    "port": 9101,
+    "token": "",
+    "upstream": ""
+  },
+  "senses": {
+    "enabled": true,
+    "max_budget_usd": 2,
+    "timeout_s": 600,
+    "require_confirm": true,
+    "cli_model": "kimi-k3.1-pro",
+    "cli_base_url": "http://127.0.0.1:8788",
+    "protected_paths": [
+      "config.json",
+      "bot/guard.py",
+      "boot/check_command.mjs",
+      ".gitignore"
+    ],
+    "relay_model": "minimax-m3.1-flash"
+  },
+  "guard": {
+    "enabled": true,
+    "use_cc_safety_net": true,
+    "max_deny_streak": 3
+  },
+  "blender": {
+    "enabled": true,
+    "timeout_s": 180,
+    "work_dir": ""
+  },
+  "solidworks": {
+    "enabled": true,
+    "work_dir": ""
+  },
+  "keil": {
+    "enabled": true,
+    "work_dir": "",
+    "timeout_s": 300
+  },
+  "cad": {
+    "enabled": true,
+    "work_dir": ""
+  },
+  "origin": {
+    "enabled": true,
+    "work_dir": ""
+  },
+  "models": {
+    "split_enabled": true,
+    "chat_model": "minimax-m3.1-flash",
+    "controller_model": "mimo-v2.6-pro",
+    "openclaw_model": "deepseek-v4.1-flash"
+  },
+  "openclaw": {
+    "enabled": true,
+    "timeout_s": 300,
+    "autostart_gateway": false
+  },
+  "gui": {
+    "enabled": true,
+    "pause_s": 0.4,
+    "screenshot_each": true
+  },
+  "images": {
+    "enabled": true,
+    "timeout_s": 120
+  },
+  "wechat_desktop": {
+    "enabled": true,
+    "min_gap_s": 3.0
+  },
+  "browser": {
+    "enabled": true,
+    "headless": true,
+    "timeout_s": 60
+  },
+  "qq_desktop": {
+    "enabled": true,
+    "api": "http://127.0.0.1:3000",
+    "token": "",
+    "min_gap_s": 2.0
+  }
+}

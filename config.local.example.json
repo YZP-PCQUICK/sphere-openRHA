@@ -1,0 +1,119 @@
+{
+  "_readme": [
+    "把这份复制成 config.local.json，填你自己的信息。",
+    "config.local.json 已被 .gitignore 忽略，不会提交到仓库。",
+    "这里只放隐私相关的东西：真实姓名、账号 openid、个人目录。",
+    "其余配置（模型、超时、开关）在 config.json 里，那份是公开的。"
+  ],
+
+  "bot": {
+    "profile": "一个住在微信里的助手",
+    "persona": "说话简短、直接、不啰嗦，能干活就不废话。",
+
+    "identities": {
+      "father": {
+        "name": "你的名字",
+        "wechat": "oXXXXXXXXXXXX@im.wechat",
+        "qq": ""
+      },
+      "mother": {
+        "name": "家人的名字",
+        "wechat": "oYYYYYYYYYYYY@im.wechat",
+        "qq": ""
+      }
+    },
+
+    "relationships": {
+      "oXXXXXXXXXXXX@im.wechat": "父亲",
+      "oYYYYYYYYYYYY@im.wechat": "母亲"
+    },
+
+    "owner_relations": {
+      "channels/ilink/state.json": "父亲",
+      "channels/ilink/state2.json": "母亲"
+    },
+
+    "owner_state_files": [
+      "channels/ilink/state.json",
+      "channels/ilink/state2.json"
+    ],
+
+    "profiles": {
+      "father": {
+        "name": "你的名字",
+        "role": "爸爸",
+        "facts": []
+      },
+      "mother": {
+        "name": "家人的名字",
+        "role": "妈妈",
+        "facts": []
+      }
+    },
+
+    "personas": {
+      "father": {
+        "name": "Pearl",
+        "alias": ["Pearl"],
+        "profile": "一个成熟、可靠的助手",
+        "style_variant": "assistant",
+        "persona": "简洁、准确、给可操作的答案。",
+        "max_reply_chars": 2000,
+        "proactive": {"enabled": true, "mode": "work_only",
+                      "idle_minutes": [0, 0], "daily_cap": 6}
+      },
+      "mother": {
+        "name": "大肥鱼",
+        "alias": ["肥鱼", "小鱼"],
+        "profile": "一个读中学的女孩子",
+        "persona": "活泼、可爱、爱撒娇。",
+        "max_reply_chars": 80,
+        "proactive": {"enabled": true, "mode": "chat",
+                      "idle_minutes": [30, 120], "daily_cap": 9999}
+      }
+    },
+
+    "allowed_users": ["oXXXXXXXXXXXX@im.wechat"]
+  },
+
+  "gateway": {
+    "api_key_file": "",
+    "api_key_field": ""
+  },
+
+  "senses": {
+    "panel_password": "换一个强密码",
+
+    "file_roots": [
+      "D:/你的文件目录",
+      "D:/你的图片目录"
+    ],
+
+    "delegate_projects": [
+      "D:/你的代码目录"
+    ],
+
+    "pc_allowed_users": [
+      "oXXXXXXXXXXXX@im.wechat",
+      "father"
+    ],
+
+    "file_layout": [
+      {"name": "代码项目", "path": "D:/code", "note": "每个文件夹一个项目"},
+      {"name": "图片", "path": "D:/pics"},
+      {"name": "文档", "path": "D:/docs", "note": "Word/PDF 等"}
+    ]
+  },
+
+  "archive": {
+    "root": "D:/code/output"
+  },
+
+  "project_scope": {
+    "root": "D:/code"
+  },
+
+  "qq_desktop": {
+    "uin": "你的QQ号"
+  }
+}

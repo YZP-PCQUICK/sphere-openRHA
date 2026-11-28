@@ -1,0 +1,81 @@
+# ===== 本地私有配置（含真实姓名/账号/目录，绝不提交）=====
+config.local.json
+config.json.bak*
+config.json.local*
+
+# ===== 密钥与凭据（绝不提交）=====
+data/smtp.json
+data/openclaw.json
+data/*secret*.json
+data/*token*.json
+channels/ilink/state*.json
+channels/ilink/state*.json.bak*
+channels/ilink/*.outbox.json
+channels/ilink/.last-rescue-mail-state.json
+channels/ilink/*.png
+channels/ilink/*.jsonl
+channels/ilink/history*.jsonl
+channels/ilink/qrcode*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ===== 运行数据（体积大、含隐私对话）=====
+data/
+!data/README.md
+backup/
+_private_docs/
+wechatauto_logs/
+
+# ===== 依赖与虚拟环境 =====
+.venv/
+venv/
+node_modules/
+boot/guardnode/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# ===== 构建产物与缓存 =====
+build/
+dist/
+.cache/
+*.spec
+boot/_cov_accum.json
+boot/_ref_tests/
+
+# ===== 编辑器与系统 =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 日志与临时文件 =====
+*.log
+*.tmp
+*.temp
+logs/
+*.bak
+*~
+*.swp
+
+# ===== 测试产生的临时文件 =====
+boot/_probe/
+boot/_fs.py
+boot/_specs/
+boot/_specs2/
+boot/_render*.txt
+probe_out/
+test_output/
+
+# ===== 开发期实验脚本与遗留物 =====
+boot/exp_*.py
+boot/demo_*.py
+boot/bench_*.py
+std.out
+trail.txt*
+*.out
+*.err

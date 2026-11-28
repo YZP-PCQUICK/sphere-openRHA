@@ -1,0 +1,6 @@
+{
+  "name": "guard-bridge",
+  "private": true,
+  "type": "module",
+  "dependencies": {}
+}
